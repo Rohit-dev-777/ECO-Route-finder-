@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6f1f2ab6b7a960f02cc0be3cbc8b51e9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6f1f2ab6b7a960f02cc0be3cbc8b51e9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6f1f2ab6b7a960f02cc0be3cbc8b51e9 = L.map(
+                "map_6f1f2ab6b7a960f02cc0be3cbc8b51e9",
+                {
+                    center: [30.30519, 78.01914],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e635d3858d32ea4d611b920d249940df = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e635d3858d32ea4d611b920d249940df.addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var poly_line_aeec49ac509f807865b4ac0dd18e07c3 = L.polyline(
+                [[30.2856375, 78.0000151], [30.2860157, 77.9994817], [30.2860157, 77.9994817], [30.2856375, 78.0000151], [30.2845333, 77.9996704], [30.2841141, 77.9992596], [30.283614, 77.9987986], [30.2841407, 77.9982397], [30.2841788, 77.9981957], [30.2843422, 77.9980075], [30.2846527, 77.99765], [30.2847475, 77.9975413], [30.2847475, 77.9975413], [30.2854214, 77.9968546], [30.2857653, 77.9964986], [30.2846527, 77.9955791], [30.2846527, 77.9955791], [30.2857653, 77.9964986], [30.2865586, 77.9956828], [30.2851367, 77.9946499], [30.2847311, 77.9943578], [30.283348, 77.9933389], [30.2815189, 77.9921844], [30.2815646, 77.9921158], [30.2821123, 77.9912513], [30.2821349, 77.9912406], [30.2822485, 77.9912487], [30.2833044, 77.9916961], [30.2834001, 77.991737], [30.2838838, 77.9919438], [30.2840716, 77.9920271], [30.2854982, 77.9926425], [30.2861912, 77.992959]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            poly_line_aeec49ac509f807865b4ac0dd18e07c3.bindTooltip(
+                `<div>
+                     Cluster 1 route ≈ 2.42 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_797c46dde143004f037eabcb75f3c2b3 = L.marker(
+                [30.2853, 77.9995],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_f0603eaf424ea818ced0864778cd0b7c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2981ed46f4a099b72ed44ab91537abbb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6e2a09f941a9957d8b4057fdff04e4c = $(`<div id="html_b6e2a09f941a9957d8b4057fdff04e4c" style="width: 100.0%; height: 100.0%;"><b>Hotel Ashrey, ISBT Road, Dehradun, Uttarakhand, India</b><br>(30.2853, 77.9995)</div>`)[0];
+                popup_2981ed46f4a099b72ed44ab91537abbb.setContent(html_b6e2a09f941a9957d8b4057fdff04e4c);
+            
+        
+
+        marker_797c46dde143004f037eabcb75f3c2b3.bindPopup(popup_2981ed46f4a099b72ed44ab91537abbb)
+        ;
+
+        
+    
+    
+            marker_797c46dde143004f037eabcb75f3c2b3.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_797c46dde143004f037eabcb75f3c2b3.setIcon(icon_f0603eaf424ea818ced0864778cd0b7c);
+            
+    
+            var marker_bccb0a9221f944f0e1a155ab02d7a78a = L.marker(
+                [30.2859, 77.999],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_a5b3bfd89f3061821cf01c713b03b6bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30c507402e557638c66cc27a55b73b19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_957f8ba9eb985081080fe4b96cb0f7df = $(`<div id="html_957f8ba9eb985081080fe4b96cb0f7df" style="width: 100.0%; height: 100.0%;"><b>Shopprix Mall, Haridwar Bypass Road, Dehradun, Uttarakhand, India</b><br>(30.2859, 77.999)</div>`)[0];
+                popup_30c507402e557638c66cc27a55b73b19.setContent(html_957f8ba9eb985081080fe4b96cb0f7df);
+            
+        
+
+        marker_bccb0a9221f944f0e1a155ab02d7a78a.bindPopup(popup_30c507402e557638c66cc27a55b73b19)
+        ;
+
+        
+    
+    
+            marker_bccb0a9221f944f0e1a155ab02d7a78a.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bccb0a9221f944f0e1a155ab02d7a78a.setIcon(icon_a5b3bfd89f3061821cf01c713b03b6bc);
+            
+    
+            var marker_50d4551956e80c7bafc3ffb2829c6c3f = L.marker(
+                [30.2847, 77.9971],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_c564f82645c5b1ec0d47538952d21a4a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d7b0042114649505eb63b9cfdad5c34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c05fb05815c5d2d252dfdaa29ced0624 = $(`<div id="html_c05fb05815c5d2d252dfdaa29ced0624" style="width: 100.0%; height: 100.0%;"><b>Graphic Era Hill University, ISBT Road, Dehradun, Uttarakhand, India</b><br>(30.2847, 77.9971)</div>`)[0];
+                popup_7d7b0042114649505eb63b9cfdad5c34.setContent(html_c05fb05815c5d2d252dfdaa29ced0624);
+            
+        
+
+        marker_50d4551956e80c7bafc3ffb2829c6c3f.bindPopup(popup_7d7b0042114649505eb63b9cfdad5c34)
+        ;
+
+        
+    
+    
+            marker_50d4551956e80c7bafc3ffb2829c6c3f.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50d4551956e80c7bafc3ffb2829c6c3f.setIcon(icon_c564f82645c5b1ec0d47538952d21a4a);
+            
+    
+            var marker_d1e4334ab8367e20823245b4a469218e = L.marker(
+                [30.284, 77.9952],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_42a591e755a0c3589c2e1e6d191646dd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09b61d636ea8a384e64be4010243d7c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b646d183891e5ad022a9994a1a6d4f2 = $(`<div id="html_3b646d183891e5ad022a9994a1a6d4f2" style="width: 100.0%; height: 100.0%;"><b>Ashirwad Enclave, ISBT Road, Dehradun, Uttarakhand, India</b><br>(30.284, 77.9952)</div>`)[0];
+                popup_09b61d636ea8a384e64be4010243d7c6.setContent(html_3b646d183891e5ad022a9994a1a6d4f2);
+            
+        
+
+        marker_d1e4334ab8367e20823245b4a469218e.bindPopup(popup_09b61d636ea8a384e64be4010243d7c6)
+        ;
+
+        
+    
+    
+            marker_d1e4334ab8367e20823245b4a469218e.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1e4334ab8367e20823245b4a469218e.setIcon(icon_42a591e755a0c3589c2e1e6d191646dd);
+            
+    
+            var marker_0e0c4dc4e2d70a52944d6f58e44c3027 = L.marker(
+                [30.2864, 77.9941],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_2d9a1575d851f39f283d8bb2f11c4086 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd8f425bd87100d4753424fe95ae8a87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_744020d4bb024c896e7074b287bc4595 = $(`<div id="html_744020d4bb024c896e7074b287bc4595" style="width: 100.0%; height: 100.0%;"><b>Sai Lok Colony, Near ISBT, Dehradun, Uttarakhand, India</b><br>(30.2864, 77.9941)</div>`)[0];
+                popup_fd8f425bd87100d4753424fe95ae8a87.setContent(html_744020d4bb024c896e7074b287bc4595);
+            
+        
+
+        marker_0e0c4dc4e2d70a52944d6f58e44c3027.bindPopup(popup_fd8f425bd87100d4753424fe95ae8a87)
+        ;
+
+        
+    
+    
+            marker_0e0c4dc4e2d70a52944d6f58e44c3027.bindTooltip(
+                `<div>
+                     Cluster 1 – Stop 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0e0c4dc4e2d70a52944d6f58e44c3027.setIcon(icon_2d9a1575d851f39f283d8bb2f11c4086);
+            
+    
+            var poly_line_6678f3d2541546b7b63a5fb46106fbad = L.polyline(
+                [[30.3241142, 78.0420417], [30.322833, 78.0426512], [30.3227616, 78.0426624], [30.322317, 78.0438422], [30.3222544, 78.0438182], [30.3222544, 78.0438182], [30.3225062, 78.0429477], [30.3226822, 78.042634], [30.3223568, 78.0424259], [30.3222359, 78.0423567], [30.3206793, 78.0410976], [30.3207409, 78.0409897], [30.3213221, 78.0397607], [30.3210962, 78.039527], [30.3209777, 78.0394072], [30.3209777, 78.0394072], [30.3202966, 78.0387372], [30.320101, 78.0380968], [30.3203474, 78.0374259], [30.319598, 78.0362048], [30.3196998, 78.0361071], [30.3203364, 78.035425], [30.3202828, 78.0353469], [30.3206363, 78.0349046], [30.3212864, 78.0342492], [30.3206931, 78.0325159], [30.320779, 78.0325343], [30.3208288, 78.0325407], [30.3215644, 78.0326357], [30.321653, 78.0326623], [30.3221848, 78.0319941], [30.3218125, 78.0316401], [30.3218125, 78.0316401], [30.3221848, 78.0319941], [30.321653, 78.0326623], [30.3222738, 78.0328922], [30.3227808, 78.0329562], [30.324454, 78.0330958], [30.324631, 78.0331082], [30.3252521, 78.0331315], [30.3266773, 78.0332343], [30.3267211, 78.0331967], [30.3268036, 78.0332668], [30.326716, 78.0333507], [30.326579, 78.0336319], [30.3263638, 78.0343421], [30.3262809, 78.0349599], [30.3265629, 78.035054], [30.3272162, 78.0353837], [30.3278575, 78.0347037], [30.328198, 78.035034], [30.3283374, 78.0351832], [30.3284766, 78.0353042], [30.3285544, 78.0353796], [30.3288854, 78.0357015], [30.3288138, 78.0358977], [30.3283761, 78.0365866], [30.3286475, 78.0366612], [30.3289764, 78.0377635], [30.329076, 78.0380713], [30.3292434, 78.0388104], [30.32943, 78.0389571], [30.3294001, 78.0390564], [30.3294857, 78.0393608], [30.3298786, 78.0403709], [30.3300106, 78.0405283], [30.3306028, 78.0414491], [30.3310991, 78.0421116], [30.3312702, 78.0424177], [30.3313471, 78.0425552], [30.3326257, 78.0428297], [30.332757, 78.04291], [30.3330236, 78.043147], [30.3332513, 78.0433455], [30.3335797, 78.0437565], [30.3336671, 78.0438531], [30.3340706, 78.0443722], [30.334306, 78.0445857], [30.3346527, 78.0447028], [30.3350973, 78.0448847], [30.3354253, 78.0452573], [30.3356216, 78.0454704], [30.3356861, 78.0455368], [30.3359907, 78.0459035], [30.3370875, 78.0455689], [30.3374781, 78.0458679], [30.3383859, 78.0452543], [30.3385952, 78.0459289], [30.3388196, 78.046627], [30.3393973, 78.0484047], [30.3394358, 78.0485362], [30.338815, 78.0492278], [30.3380417, 78.0497856], [30.3373869, 78.0498925]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            poly_line_6678f3d2541546b7b63a5fb46106fbad.bindTooltip(
+                `<div>
+                     Cluster 0 route ≈ 5.69 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_669be40d6f1cc4feb6eecf93292e3868 = L.marker(
+                [30.324, 78.0429],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_d7ebc325cdc377ca8190f099b599c56e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cbc40bacb1dbf25f976135ed904d0c8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d54cc259a4d2ac32f98e3bd50dcdf652 = $(`<div id="html_d54cc259a4d2ac32f98e3bd50dcdf652" style="width: 100.0%; height: 100.0%;"><b>Astley Hall, Rajpur Road, Dehradun, Uttarakhand, India</b><br>(30.324, 78.0429)</div>`)[0];
+                popup_cbc40bacb1dbf25f976135ed904d0c8d.setContent(html_d54cc259a4d2ac32f98e3bd50dcdf652);
+            
+        
+
+        marker_669be40d6f1cc4feb6eecf93292e3868.bindPopup(popup_cbc40bacb1dbf25f976135ed904d0c8d)
+        ;
+
+        
+    
+    
+            marker_669be40d6f1cc4feb6eecf93292e3868.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_669be40d6f1cc4feb6eecf93292e3868.setIcon(icon_d7ebc325cdc377ca8190f099b599c56e);
+            
+    
+            var marker_7fe3644004abfef50e76a61c2dd1d97b = L.marker(
+                [30.3218, 78.0432],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_5295c9914f99f3d674db7c6ee2e3528e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_00126135a499983f3e55c95f86607aa4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25f14519511a45fcdd355438bde126cc = $(`<div id="html_25f14519511a45fcdd355438bde126cc" style="width: 100.0%; height: 100.0%;"><b>Parade Ground, Clock Tower Area, Dehradun, Uttarakhand, India</b><br>(30.3218, 78.0432)</div>`)[0];
+                popup_00126135a499983f3e55c95f86607aa4.setContent(html_25f14519511a45fcdd355438bde126cc);
+            
+        
+
+        marker_7fe3644004abfef50e76a61c2dd1d97b.bindPopup(popup_00126135a499983f3e55c95f86607aa4)
+        ;
+
+        
+    
+    
+            marker_7fe3644004abfef50e76a61c2dd1d97b.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7fe3644004abfef50e76a61c2dd1d97b.setIcon(icon_5295c9914f99f3d674db7c6ee2e3528e);
+            
+    
+            var marker_40e2ab3cbf2d2d5bd2b8691fefa4af7f = L.marker(
+                [30.321, 78.0391],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_b19a58188fec3ed330864e1a9c6d6b70 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5de32f6d79988c87b5e9d2ae1118ab9a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46e6e022d5f11413b6384ae6b9cde3ea = $(`<div id="html_46e6e022d5f11413b6384ae6b9cde3ea" style="width: 100.0%; height: 100.0%;"><b>Orient Cinema Road, Dehradun, Uttarakhand, India</b><br>(30.321, 78.0391)</div>`)[0];
+                popup_5de32f6d79988c87b5e9d2ae1118ab9a.setContent(html_46e6e022d5f11413b6384ae6b9cde3ea);
+            
+        
+
+        marker_40e2ab3cbf2d2d5bd2b8691fefa4af7f.bindPopup(popup_5de32f6d79988c87b5e9d2ae1118ab9a)
+        ;
+
+        
+    
+    
+            marker_40e2ab3cbf2d2d5bd2b8691fefa4af7f.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_40e2ab3cbf2d2d5bd2b8691fefa4af7f.setIcon(icon_b19a58188fec3ed330864e1a9c6d6b70);
+            
+    
+            var marker_bbaf542090ecae16dbd362d6b7b9bfd9 = L.marker(
+                [30.3218, 78.0315],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_499dbadda7027f2871e0589d94dd632a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8adfc9da1389be9e5e078ab753064d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2350f750a9fe96a4ab69c6c7bf0e1793 = $(`<div id="html_2350f750a9fe96a4ab69c6c7bf0e1793" style="width: 100.0%; height: 100.0%;"><b>Laxman Market, Dehradun</b><br>(30.3218, 78.0315)</div>`)[0];
+                popup_f8adfc9da1389be9e5e078ab753064d6.setContent(html_2350f750a9fe96a4ab69c6c7bf0e1793);
+            
+        
+
+        marker_bbaf542090ecae16dbd362d6b7b9bfd9.bindPopup(popup_f8adfc9da1389be9e5e078ab753064d6)
+        ;
+
+        
+    
+    
+            marker_bbaf542090ecae16dbd362d6b7b9bfd9.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bbaf542090ecae16dbd362d6b7b9bfd9.setIcon(icon_499dbadda7027f2871e0589d94dd632a);
+            
+    
+            var marker_4858771faeefd73d63b9c35a32496954 = L.marker(
+                [30.337, 78.0498],
+                {
+}
+            ).addTo(map_6f1f2ab6b7a960f02cc0be3cbc8b51e9);
+        
+    
+            var icon_8d34a2c39e01e08f4aee8f9968ae0cc2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fdf378b32e0ecbff20aa566307fcb4e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2706a81718b91bd05a41022329c4b8ff = $(`<div id="html_2706a81718b91bd05a41022329c4b8ff" style="width: 100.0%; height: 100.0%;"><b>Pacific Mall, Rajpur Road, Dehradun, Uttarakhand, India</b><br>(30.337, 78.0498)</div>`)[0];
+                popup_fdf378b32e0ecbff20aa566307fcb4e5.setContent(html_2706a81718b91bd05a41022329c4b8ff);
+            
+        
+
+        marker_4858771faeefd73d63b9c35a32496954.bindPopup(popup_fdf378b32e0ecbff20aa566307fcb4e5)
+        ;
+
+        
+    
+    
+            marker_4858771faeefd73d63b9c35a32496954.bindTooltip(
+                `<div>
+                     Cluster 0 – Stop 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4858771faeefd73d63b9c35a32496954.setIcon(icon_8d34a2c39e01e08f4aee8f9968ae0cc2);
+            
+</script>
+</html>
